@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schedule Matrix - Enhanced Student Schedule System</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="desktop-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo-container">
+                    <div class="logo-icon">📅</div>
+                    <span class="logo-text">Schedule Matrix</span>
+                </div>
+                <button class="sidebar-toggle" id="sidebar-toggle">
+                    <span class="toggle-icon">≡</span>
+                </button>
+            </div>
+            
+            <nav class="main-navigation">
+                <div class="nav-section">
+                    <div class="nav-item active" id="nav-personal" data-view="personal">
+                        <span class="nav-icon">👤</span>
+                        <span class="nav-text">Personal Schedule</span>
+                    </div>
+                    <div class="nav-item" id="nav-group" data-view="group">
+                        <span class="nav-icon">👥</span>
+                        <span class="nav-text">Find Free Slots</span>
+                    </div>
+                </div>
+            </nav>
+            
+            <div class="sidebar-footer">
+                <div class="user-profile" id="user-profile" style="display: none;">
+                    <div class="profile-avatar">
+                        <span id="profile-initials">??</span>
+                    </div>
+                    <div class="profile-info">
+                        <div class="profile-name" id="profile-name">Student</div>
+                        <div class="profile-id" id="profile-id">2024MBA000</div>
+                    </div>
+                </div>
+                <button class="logout-btn" id="logout-btn" style="display: none;">
+                    <span class="logout-icon">🚪</span>
+                    <span class="logout-text">Logout</span>
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Landing Page -->
+            <section class="modern-landing" id="landing-section">
+                <!-- Animated Background -->
+                <div class="animated-background">
+                    <div class="bg-orb orb-1"></div>
+                    <div class="bg-orb orb-2"></div>
+                    <div class="bg-orb orb-3"></div>
+                </div>
+                
+                <div class="landing-wrapper">
+                    <div class="landing-hero">
+                        <h1 class="title-brand">Schedule Matrix</h1>
+                        <p class="subtitle-elegant">Enhanced Student Schedule System with Glassmorphism Design</p>
+                        <p class="description-text">Access your personalized MBA schedule and find common free slots with your peers. Built with modern web technologies and intuitive design.</p>
+                    </div>
+                    
+                    <div class="access-card">
+                        <div class="card-header">
+                            <h2 class="card-title">Student Access</h2>
+                            <p class="card-subtitle">Enter your roll number to access your schedule</p>
+                        </div>
+                        
+                        <form class="access-form" id="login-form">
+                            <div class="input-group">
+                                <label for="roll-number" class="input-label">Roll Number</label>
+                                <input 
+                                    type="text" 
+                                    id="roll-number" 
+                                    class="access-input" 
+                                    placeholder="2024MBA001" 
+                                    maxlength="10"
+                                    autocomplete="username"
+                                >
+                                <div class="input-underline"></div>
+                            </div>
+                            
+                            <button type="submit" class="access-button" id="access-btn">
+                                <span class="btn-text">Access Schedule</span>
+                                <div class="btn-shimmer"></div>
+                            </button>
+                        </form>
+                        
+                        <div class="error-message" id="error-message" style="display: none;"></div>
+                        <div class="loading-spinner" id="loading-spinner" style="display: none;">
+                            <div class="spinner-ring"></div>
+                            <span class="loading-text">Loading your schedule...</span>
+                        </div>
+                    </div>
+                    
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="feature-icon">📚</div>
+                            <h3 class="feature-title">Personal Schedule</h3>
+                            <p class="feature-desc">View your personalized timetable with lecture details, timings, and classroom locations.</p>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">👥</div>
+                            <h3 class="feature-title">Group Free Slots</h3>
+                            <p class="feature-desc">Find common free time slots with multiple students for group study or meetings.</p>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">🔍</div>
+                            <h3 class="feature-title">Smart Search</h3>
+                            <p class="feature-desc">Search through your courses and quickly navigate to specific subjects or dates.</p>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">📱</div>
+                            <h3 class="feature-title">Responsive Design</h3>
+                            <p class="feature-desc">Access your schedule seamlessly across desktop and mobile devices.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Schedule Section -->
+            <section class="schedule-section" id="schedule-section" style="display: none;">
+                <!-- Content Header -->
+                <div class="content-header">
+                    <div class="header-info">
+                        <h1 class="page-title" id="page-title">Personal Schedule</h1>
+                        <p class="page-subtitle" id="page-subtitle">View your personalized timetable</p>
+                    </div>
+                    
+                    <div class="header-controls">
+                        <button class="control-btn" id="search-toggle">
+                            <span class="btn-icon">🔍</span>
+                            <span class="btn-label">Search</span>
+                        </button>
+                        
+                        <button class="control-btn" id="date-picker-toggle">
+                            <span class="btn-icon">📅</span>
+                            <span class="btn-label">Date</span>
+                        </button>
+                        
+                        <button class="control-btn" id="refresh-btn">
+                            <span class="btn-icon">🔄</span>
+                            <span class="btn-label">Refresh</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Glass Panels -->
+                <div class="glass-panels">
+                    <!-- Search Panel -->
+                    <div class="glass-panel search-panel" id="search-panel" style="display: none;">
+                        <div class="panel-header">
+                            <h3 class="panel-title">Search Courses</h3>
+                            <button class="panel-close" id="search-close">×</button>
+                        </div>
+                        
+                        <div class="search-container">
+                            <input 
+                                type="text" 
+                                id="search-input" 
+                                class="search-input" 
+                                placeholder="Search for courses, subjects, or topics..."
+                            >
+                            <div class="search-results" id="search-results"></div>
+                        </div>
+                    </div>
+                    
+                    <!-- Date Picker Panel -->
+                    <div class="glass-panel date-picker-panel" id="date-picker-panel" style="display: none;">
+                        <div class="panel-header">
+                            <h3 class="panel-title">Select Date</h3>
+                            <button class="panel-close" id="date-picker-close">×</button>
+                        </div>
+                        
+                        <div class="date-picker-container">
+                            <input 
+                                type="date" 
+                                id="date-picker-input" 
+                                class="date-picker-input"
+                            >
+                            <button class="date-picker-btn" id="date-picker-apply">Apply</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Personal Schedule Content -->
+                <div class="schedule-content" id="personal-schedule" style="display: block;">
+                    <!-- Date Navigation -->
+                    <div class="date-navigation">
+                        <button class="nav-arrow prev" id="prev-day">‹</button>
+                        
+                        <div class="date-selector" id="date-selector">
+                            <!-- Date buttons will be populated by JavaScript -->
+                        </div>
+                        
+                        <button class="nav-arrow next" id="next-day">›</button>
+                    </div>
+                    
+                    <!-- Schedule Display -->
+                    <div class="schedule-display">
+                        <div class="schedule-header">
+                            <h2 class="schedule-date" id="current-date">Select a date</h2>
+                            <p class="schedule-day" id="current-day">to view your schedule</p>
+                        </div>
+                        
+                        <div class="schedule-cards-container" id="schedule-cards">
+                            <!-- Schedule cards will be populated by JavaScript -->
+                        </div>
+                        
+                        <div class="no-classes-message" id="no-classes" style="display: none;">
+                            <div class="no-classes-icon">📅</div>
+                            <h3 class="no-classes-title">No Classes Today</h3>
+                            <p class="no-classes-desc">Enjoy your free day! Use the date navigation to view other days.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Group Free Slots Content -->
+                <div class="group-section" id="group-schedule" style="display: none;">
+                    <div class="group-layout">
+                        <!-- Side Controls Panel -->
+                        <div class="side-controls-panel" id="group-controls">
+                            <div class="controls-header">
+                                <h3 class="controls-title">Find Free Slots</h3>
+                                <p class="controls-subtitle">Enter student roll numbers to find common free time</p>
+                            </div>
+                            
+                            <div class="date-selection">
+                                <label class="control-label">Analysis Date</label>
+                                <input 
+                                    type="date" 
+                                    id="group-date-input" 
+                                    class="group-date-input"
+                                >
+                            </div>
+                            
+                            <div class="students-input-section">
+                                <label class="control-label">Student Roll Numbers</label>
+                                <div class="students-list" id="students-list">
+                                    <div class="student-input-row">
+                                        <input 
+                                            type="text" 
+                                            class="student-input" 
+                                            placeholder="2024MBA001"
+                                            maxlength="10"
+                                        >
+                                        <button class="remove-student-btn" onclick="removeStudentInput(this)">×</button>
+                                    </div>
+                                </div>
+                                
+                                <button class="add-student-btn" id="add-student-btn">
+                                    <span class="btn-icon">+</span>
+                                    <span class="btn-text">Add Student</span>
+                                </button>
+                            </div>
+                            
+                            <div class="action-controls">
+                                <button class="analyze-btn" id="analyze-btn">
+                                    <span class="btn-text">Analyze Free Slots</span>
+                                    <div class="btn-glow"></div>
+                                </button>
+                                
+                                <button class="clear-btn" id="clear-inputs-btn">Clear All</button>
+                            </div>
+                        </div>
+                        
+                        <!-- Results Main Area -->
+                        <div class="results-main-area" id="results-area" style="display: none;">
+                            <div class="results-header">
+                                <h3 class="results-title">Analysis Results</h3>
+                                <div class="results-date" id="results-date">Date: Not selected</div>
+                            </div>
+                            
+                            <div class="free-slots-results" id="free-slots-display">
+                                <!-- Free slots results will be populated by JavaScript -->
+                            </div>
+                            
+                            <div class="schedules-preview-panel" id="individual-schedules">
+                                <!-- Individual schedules will be populated by JavaScript -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script_static.js"></script>
+</body>
+</html>

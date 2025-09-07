@@ -1,0 +1,242 @@
+{
+  "OTC": {
+    "full_name": "Organizational Transformation & Change",
+    "classroom": "A02",
+    "code": "OTC"
+  },
+  "AFSA": {
+    "full_name": "Advanced Financial Statement Analysis",
+    "classroom": "A01",
+    "code": "AFSA"
+  },
+  "CB": {
+    "full_name": "Consumer behaviour",
+    "classroom": "A01",
+    "code": "CB"
+  },
+  "TCBA": {
+    "full_name": "Tech Consulting and Business Analysis",
+    "classroom": "A02",
+    "code": "TCBA"
+  },
+  "PM": {
+    "full_name": "Project Management",
+    "classroom": "A02",
+    "code": "PM"
+  },
+  "WAI": {
+    "full_name": "Working with AI",
+    "classroom": "A06",
+    "code": "WAI"
+  },
+  "DV": {
+    "full_name": "Data Visualization and Business Storytelling",
+    "classroom": "A01",
+    "code": "DV"
+  },
+  "AMR": {
+    "full_name": "Advance Marketing Research",
+    "classroom": "A02",
+    "code": "AMR"
+  },
+  "CMN": {
+    "full_name": "Conflict Management & Negotiation",
+    "classroom": "A06",
+    "code": "CMN"
+  },
+  "CS": {
+    "full_name": "Corporate Strategy",
+    "classroom": "A02",
+    "code": "CS"
+  },
+  "SAPM": {
+    "full_name": "Security Analysis and Portfolio Management",
+    "classroom": "A01",
+    "code": "SAPM"
+  },
+  "DPM": {
+    "full_name": "Digital Product Management",
+    "classroom": "A02",
+    "code": "DPM"
+  },
+  "FMCGM": {
+    "full_name": "FMCG Marketing",
+    "classroom": "A06",
+    "code": "FMCGM"
+  },
+  "STARTUP": {
+    "full_name": "Startup Mindset",
+    "classroom": "A01",
+    "code": "STARTUP"
+  },
+  "INVB": {
+    "full_name": "Investment Banking",
+    "classroom": "A06",
+    "code": "INVB"
+  },
+  "BM": {
+    "full_name": "Brand Management",
+    "classroom": "A01",
+    "code": "BM"
+  },
+  "OFD": {
+    "full_name": "Options Futures and Derivatives",
+    "classroom": "A02",
+    "code": "OFD"
+  },
+  "AMS": {
+    "full_name": "Agile Management with Scrum",
+    "classroom": "A02",
+    "code": "AMS"
+  },
+  "EBD": {
+    "full_name": "Entrepreneurship and Business Development",
+    "classroom": "A02",
+    "code": "EBD"
+  },
+  "BAMD": {
+    "full_name": "Business Analytics for Managerial Decisions (BAMD)",
+    "classroom": "A01",
+    "code": "BAMD"
+  },
+  "SCM": {
+    "full_name": "Supply Chain Management",
+    "classroom": "A01",
+    "code": "SCM"
+  },
+  "DTSC": {
+    "full_name": "Digital Transformation of Supply Chain",
+    "classroom": "A02",
+    "code": "DTSC"
+  },
+  "MPB": {
+    "full_name": "Managing Platform Business",
+    "classroom": "A01",
+    "code": "MPB"
+  },
+  "GPP": {
+    "full_name": "Game People Play",
+    "classroom": "A01",
+    "code": "GPP"
+  },
+  "PRICING": {
+    "full_name": "Pricing & Policy",
+    "classroom": "A01",
+    "code": "PRICING"
+  },
+  "ECOM": {
+    "full_name": "E-business and E-commerce",
+    "classroom": "A02",
+    "code": "ECOM"
+  },
+  "RMS": {
+    "full_name": "Retail & E-business Management Strategy (RMS)",
+    "classroom": "A01",
+    "code": "RMS"
+  },
+  "PMA": {
+    "full_name": "Product Management and Analytics",
+    "classroom": "A01",
+    "code": "PMA"
+  },
+  "FP": {
+    "full_name": "Financial Planning and Wealth Management",
+    "classroom": "A06",
+    "code": "FP"
+  },
+  "SDM": {
+    "full_name": "Sales & Distribution Management",
+    "classroom": "A02",
+    "code": "SDM"
+  },
+  "SOM": {
+    "full_name": "Service Operations Management",
+    "classroom": "A02",
+    "code": "SOM"
+  },
+  "EF": {
+    "full_name": "Entrepreneurship & Finance",
+    "classroom": "A06",
+    "code": "EF"
+  },
+  "BOM": {
+    "full_name": "Bank Operations Management",
+    "classroom": "A06",
+    "code": "BOM"
+  },
+  "SCA": {
+    "full_name": "Supply Chain Analytics",
+    "classroom": "A03",
+    "code": "SCA"
+  },
+  "CRM": {
+    "full_name": "Customer Relationship Marketing",
+    "classroom": "A01",
+    "code": "CRM"
+  },
+  "FISM": {
+    "full_name": "Fixed Income Securities and Markets",
+    "classroom": "A03",
+    "code": "FISM"
+  },
+  "PCM": {
+    "full_name": "Performance & Compensation Management",
+    "classroom": "A03",
+    "code": "PCM"
+  },
+  "CTM": {
+    "full_name": "Competency & Talent Management",
+    "classroom": "A01",
+    "code": "CTM"
+  },
+  "MST": {
+    "full_name": "Managing Strategic Transformation",
+    "classroom": "A03",
+    "code": "MST"
+  },
+  "MOS": {
+    "full_name": "Marketing of Services",
+    "classroom": "A03",
+    "code": "MOS"
+  },
+  "DM": {
+    "full_name": "Digital Marketing",
+    "classroom": "A06",
+    "code": "DM"
+  },
+  "FME": {
+    "full_name": "Financial Modelling using MS Excel",
+    "classroom": "A02",
+    "code": "FME"
+  },
+  "MCBPP": {
+    "full_name": "Managing Consulting Business, A Practitioner's Perspective",
+    "classroom": "A02",
+    "code": "MCBPP"
+  },
+  "BAV": {
+    "full_name": "Business Analysis & Valuation",
+    "classroom": "A01",
+    "code": "BAV"
+  },
+  "BMD": {
+    "full_name": "Business Model",
+    "classroom": "A01",
+    "code": "BMD"
+  },
+  "IM": {
+    "full_name": "International Marketing",
+    "classroom": "A01",
+    "code": "IM"
+  },
+  "SP": {
+    "full_name": "Strategic Procurement",
+    "classroom": "A01",
+    "code": "SP"
+  },
+  "BTDE": {
+    "full_name": "Business transformation in the Digital Era",
+    "classroom": "A03",
+    "code": "BTDE"
+  }
+}
